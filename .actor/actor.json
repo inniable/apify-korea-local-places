@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "korea-local-places-map-scraper",
+  "title": "Korea Local Places, Restaurants, Cafes & Clinics Map Scraper (KakaoMap EN JSON / MCP)",
+  "description": "Bypass the Korea Google Maps wall. Fast, proxy-free scraper for South Korean restaurants, cafes, Gangnam dermatology clinics, hotels, and local businesses using live Korean map data (KakaoMap). Supports English & Korean queries with ratings, review counts, GPS coordinates, Instagram/websites, amenities, and Kakao/Naver/Google Maps links.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

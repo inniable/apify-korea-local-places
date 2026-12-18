@@ -1,0 +1,16 @@
+{
+  "name": "korea-local-places-map-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fast, proxy-free South Korea local business, restaurant, cafe, hotel, and clinic scraper powered by live Korean map data (KakaoMap). Accepts English or Korean queries and outputs English-enriched JSON with ratings, review counts, GPS coordinates, addresses, phone numbers, Instagram/websites, amenities, and Kakao/Naver/Google Maps deep links.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

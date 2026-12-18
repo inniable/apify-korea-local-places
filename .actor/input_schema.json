@@ -1,0 +1,49 @@
+{
+  "title": "Korea Local Places Map Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "queries": {
+      "title": "Search Queries (English or Korean)",
+      "type": "array",
+      "description": "One or more search terms for South Korea places (e.g. 'Seongsu cafe', 'Myeongdong restaurant', 'Gangnam dermatology', 'Hongdae BBQ', '제주도 카페', '명동 맛집').",
+      "editor": "stringList",
+      "default": [
+        "Seongsu cafe",
+        "Myeongdong restaurant",
+        "Gangnam dermatology"
+      ]
+    },
+    "maxResultsPerQuery": {
+      "title": "Max Places per Query",
+      "type": "integer",
+      "description": "Maximum number of places to extract per query (1–150; 15 places per page).",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 150
+    },
+    "sortBy": {
+      "title": "Sort Order",
+      "type": "string",
+      "description": "Sort results by relevance (0) or popularity/reviews (1).",
+      "editor": "select",
+      "default": "relevance",
+      "enum": ["relevance", "popularity"]
+    },
+    "minRating": {
+      "title": "Minimum Rating (Optional)",
+      "type": "number",
+      "description": "Filter places with average rating >= this value (0 = include all).",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 5
+    },
+    "minReviews": {
+      "title": "Minimum Review Count (Optional)",
+      "type": "integer",
+      "description": "Filter places with reviewCount >= this value (0 = include all).",
+      "default": 0,
+      "minimum": 0
+    }
+  }
+}

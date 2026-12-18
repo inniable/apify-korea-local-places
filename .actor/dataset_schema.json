@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Korea Places Overview",
+      "transformation": {
+        "fields": [
+          "query",
+          "rank",
+          "name",
+          "categoryEnglish",
+          "ratingAverage",
+          "reviewCount",
+          "roadAddress",
+          "phone",
+          "homepageOrInstagram",
+          "kakaoMapUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "query": { "label": "Query", "format": "text" },
+          "rank": { "label": "Rank", "format": "number" },
+          "name": { "label": "Place Name", "format": "text" },
+          "categoryEnglish": { "label": "Category (EN)", "format": "text" },
+          "ratingAverage": { "label": "Rating", "format": "number" },
+          "reviewCount": { "label": "Reviews", "format": "number" },
+          "roadAddress": { "label": "Address", "format": "text" },
+          "phone": { "label": "Phone", "format": "text" },
+          "homepageOrInstagram": { "label": "Web / IG", "format": "link" },
+          "kakaoMapUrl": { "label": "KakaoMap", "format": "link" }
+        }
+      }
+    }
+  }
+}
